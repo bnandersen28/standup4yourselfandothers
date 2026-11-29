@@ -24,6 +24,7 @@ export default function BookForm() {
 
         try {
             await addBook(bookData);
+            form.reset();
             setMessage("Book added successfully!");
         } catch (error) {
             console.error("Error adding book:", error);
